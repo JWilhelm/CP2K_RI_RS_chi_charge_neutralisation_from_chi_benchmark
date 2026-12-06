@@ -4,8 +4,8 @@ Benchmark of a CP2K pull request for periodic RI-RS RPA and GW with k-points (`g
 The RI fit gives the occupied-virtual pair densities of q = 0 a small spurious charge. The code removes it from χ(q).
 The two quantities it needs at q = 0, v0ᴴ χ(0) v0 and χ(0) v0 (v0 = M(0)⁻¹ ĉ/|ĉ|, the charge vector in the RI metric), are:
 
-- in the current CP2K master (ac741e6bd2): computed by a separate sum over occupied and virtual orbitals,
-- with the PR: taken from χ_PQ(q = 0, iω) itself, on every k mesh that contains q = 0 (odd Monkhorst-Pack and
+- in the current CP2K master (ac741e6bd2): computed by a separate sum over occupied and virtual orbitals (`compute_charge_leak_q0`; renamed `charge_leak_q0_from_orbitals` by the PR),
+- with the PR: taken from χ_PQ(q = 0, iω) itself (`charge_leak_q0_from_chi`), on every k mesh that contains q = 0 (odd Monkhorst-Pack and
   Γ-centred meshes).
 
 Shifted even meshes do not contain q = 0 and keep the orbital sums. Both ways give the same numbers up to the screening

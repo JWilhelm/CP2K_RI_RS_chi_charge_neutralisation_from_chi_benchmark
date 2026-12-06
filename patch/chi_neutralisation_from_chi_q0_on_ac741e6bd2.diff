@@ -1,5 +1,5 @@
 diff --git a/src/gw_ri_rs_small_cell_full_kp_utils.F b/src/gw_ri_rs_small_cell_full_kp_utils.F
-index d08805ee0e..5febe096af 100644
+index d08805ee0e..a89e0a877b 100644
 --- a/src/gw_ri_rs_small_cell_full_kp_utils.F
 +++ b/src/gw_ri_rs_small_cell_full_kp_utils.F
 @@ -1228,7 +1228,13 @@ CONTAINS
@@ -7,56 +7,74 @@ index d08805ee0e..5febe096af 100644
        ! continuous in q: X0 = Σ (Z(0)^H ρ) m* becomes M(0)^-1 X0 = Σ d m*, and M(q) M(0)^-1 X0 at q.
        ! Carrying X0 itself to q would let M(q)^-1 amplify its O(q) mismatch in ill-conditioned metrics.
 -      CALL compute_charge_leak_q0(bs_env, gwkp_env, MATMUL(M_inv, charge_hat), X0)
-+      ! On meshes that contain q = 0, L0 and X0 are taken from χ_PQ(q=0,iω) itself, so that E_c depends on
++      ! On q meshes that contain Γ, L0 and X0 are taken from χ_PQ(q=0,iω) itself, so that E_c depends on
 +      ! the orbitals only through χ_PQ(q,iω), as the RPA derivatives require.
-+      IF (zero_q_index(bs_env) > 0) THEN
-+         CALL charge_leak_from_chi_q0(bs_env, gwkp_env, MATMUL(M_inv, charge_hat), X0)
++      IF (q_mesh_contains_Gamma(bs_env)) THEN
++         CALL charge_leak_q0_from_chi(bs_env, gwkp_env, MATMUL(M_inv, charge_hat), X0)
 +      ELSE
-+         CALL compute_charge_leak_q0(bs_env, gwkp_env, MATMUL(M_inv, charge_hat), X0)
++         CALL charge_leak_q0_from_orbitals(bs_env, gwkp_env, MATMUL(M_inv, charge_hat), X0)
 +      END IF
        ALLOCATE (X_coef(n_RI, SIZE(X0, 2)))
        X_coef(:, :) = MATMUL(M_inv, X0)
        DEALLOCATE (X0)
-@@ -1296,6 +1302,7 @@ CONTAINS
+@@ -1296,18 +1302,19 @@ CONTAINS
  !> The RI fit gives ρ_ia = ψ_ik* ψ_ak (exactly neutral) the charge m_ia(k) = Σ_l g_l* ψ_ik(r_l) ψ_ak(r_l)*
  !> with g = Z(0) v0. With the time dependence and cosine transform of compute_chi,
  !> L0(iω) = (s/N_k) Σ_k,ia |m_ia|² w_ia(iω) and X0(iω) = Z(0)^H T(iω), T_l = (s/N_k) Σ_k,ia ψ_i ψ_a* m_ia* w_ia.
-+!> Used on meshes without q = 0 (even k meshes); otherwise charge_leak_from_chi_q0.
++!> Used on q meshes without Γ (shifted even k meshes); otherwise charge_leak_q0_from_chi.
  !> \param bs_env ...
  !> \param gwkp_env ...
  !> \param v0 M(0)^-1 c/|c|
-@@ -1379,6 +1386,63 @@ CONTAINS
+ !> \param X0 X(iω) in the projection space Z(0)^H ρ
+ ! **************************************************************************************************
+-   SUBROUTINE compute_charge_leak_q0(bs_env, gwkp_env, v0, X0)
++   SUBROUTINE charge_leak_q0_from_orbitals(bs_env, gwkp_env, v0, X0)
+       TYPE(post_scf_bandstructure_type), POINTER         :: bs_env
+       TYPE(gwkp_type), INTENT(INOUT)                     :: gwkp_env
+       COMPLEX(KIND=dp), INTENT(IN)                       :: v0(:)
+       COMPLEX(KIND=dp), ALLOCATABLE, INTENT(OUT)         :: X0(:, :)
  
-    END SUBROUTINE compute_charge_leak_q0
+-      CHARACTER(LEN=*), PARAMETER :: routineN = 'compute_charge_leak_q0'
++      CHARACTER(LEN=*), PARAMETER :: routineN = 'charge_leak_q0_from_orbitals'
  
+       COMPLEX(KIND=dp), ALLOCATABLE                      :: cross(:, :), g0(:), m(:, :), psi(:, :), &
+                                                             T_tau(:, :), work(:, :), X_tau(:, :), &
+@@ -1377,7 +1384,61 @@ CONTAINS
+ 
+       CALL timestop(handle)
+ 
+-   END SUBROUTINE compute_charge_leak_q0
++   END SUBROUTINE charge_leak_q0_from_orbitals
++
 +! **************************************************************************************************
 +!> \brief Spurious charge of the fitted q = 0 occupied-virtual pair densities from χ_PQ(q=0,iω).
 +!> The RI fit gives ρ_ia = ψ_ik* ψ_ak (exactly neutral) the charge m_ia(k) = Σ_l g_l* ψ_ik(r_l) ψ_ak(r_l)*
 +!> with g = Z(0) v0. Summed with the time dependence and cosine transform of compute_chi, this is
-+!> L0(iω) = v0^H χ(q=0,iω) v0 and X0(iω) = χ(q=0,iω) v0, taken here from χ_PQ(q=0,iω) of a mesh that
-+!> contains q = 0.
++!> L0(iω) = v0^H χ(q=0,iω) v0 and X0(iω) = χ(q=0,iω) v0, taken here from χ_PQ(q=0,iω) of a q mesh that
++!> contains Γ.
 +!> \param bs_env ...
 +!> \param gwkp_env chi_q_frequency of the owned q points; leak_l0 is set here
 +!> \param v0 M(0)^-1 c/|c|
 +!> \param X0 X(iω) in the projection space Z(0)^H ρ
 +! **************************************************************************************************
-+   SUBROUTINE charge_leak_from_chi_q0(bs_env, gwkp_env, v0, X0)
++   SUBROUTINE charge_leak_q0_from_chi(bs_env, gwkp_env, v0, X0)
 +      TYPE(post_scf_bandstructure_type), POINTER         :: bs_env
 +      TYPE(gwkp_type), INTENT(INOUT)                     :: gwkp_env
 +      COMPLEX(KIND=dp), INTENT(IN)                       :: v0(:)
 +      COMPLEX(KIND=dp), ALLOCATABLE, INTENT(OUT)         :: X0(:, :)
 +
 +      COMPLEX(KIND=dp), ALLOCATABLE                      :: chi(:, :)
-+      INTEGER                                            :: iq_zero, j_w, n_t
++      INTEGER                                            :: iq_Gamma, j_w, n_t
 +
 +      n_t = bs_env%num_time_freq_points
-+      iq_zero = zero_q_index(bs_env)
++      ! Γ is the mesh point with q = 0
++      iq_Gamma = MINLOC(SUM(ABS(bs_env%kpoints_chi_eps_W%xkp(:, 1:bs_env%nkp_scf_desymm)), DIM=1), DIM=1)
 +      ALLOCATE (X0(bs_env%n_RI, n_t), SOURCE=z_zero)
 +      ALLOCATE (gwkp_env%leak_l0(n_t), SOURCE=0.0_dp)
-+      IF (MODULO(iq_zero, bs_env%para_env%num_pe) == bs_env%para_env%mepos) THEN
++      IF (MODULO(iq_Gamma, bs_env%para_env%num_pe) == bs_env%para_env%mepos) THEN
 +         ALLOCATE (chi(bs_env%n_RI, bs_env%n_RI))
 +         DO j_w = 1, n_t
-+            CALL hermitian_columns_from_real(gwkp_env%chi_q_frequency(gwkp_env%q_slot(iq_zero))%values(:, :, j_w), &
++            CALL hermitian_columns_from_real(gwkp_env%chi_q_frequency(gwkp_env%q_slot(iq_Gamma))%values(:, :, j_w), &
 +                                             1, bs_env%n_RI, chi)
 +            X0(:, j_w) = MATMUL(chi, v0)
 +            gwkp_env%leak_l0(j_w) = REAL(DOT_PRODUCT(v0, X0(:, j_w)), dp)
@@ -66,26 +84,21 @@ index d08805ee0e..5febe096af 100644
 +      CALL bs_env%para_env%sum(X0)
 +      CALL bs_env%para_env%sum(gwkp_env%leak_l0)
 +
-+   END SUBROUTINE charge_leak_from_chi_q0
++   END SUBROUTINE charge_leak_q0_from_chi
 +
 +! **************************************************************************************************
-+!> \brief Index of q = 0 in the q mesh of χ, ε and W; 0 if it is not a mesh point (even k meshes).
++!> \brief True if Γ (q = 0) is a point of the q mesh of χ, ε and W (odd and Γ-centred k meshes).
 +!> \param bs_env ...
 +!> \return ...
 +! **************************************************************************************************
-+   PURE FUNCTION zero_q_index(bs_env) RESULT(iq_zero)
++   PURE FUNCTION q_mesh_contains_Gamma(bs_env)
 +      TYPE(post_scf_bandstructure_type), INTENT(IN)      :: bs_env
-+      INTEGER                                            :: iq_zero
++      LOGICAL                                            :: q_mesh_contains_Gamma
 +
-+      INTEGER                                            :: ikp
++      q_mesh_contains_Gamma = MINVAL(SUM(ABS(bs_env%kpoints_chi_eps_W%xkp(:, 1:bs_env%nkp_scf_desymm)), DIM=1)) &
++                              < eps_kpoint
 +
-+      iq_zero = 0
-+      DO ikp = 1, bs_env%nkp_scf_desymm
-+         IF (ALL(ABS(bs_env%kpoints_chi_eps_W%xkp(:, ikp)) < eps_kpoint)) iq_zero = ikp
-+      END DO
-+
-+   END FUNCTION zero_q_index
-+
++   END FUNCTION q_mesh_contains_Gamma
+ 
  ! **************************************************************************************************
  !> \brief Contract the occupied density with the bare RI Coulomb operator.
- !> \param bs_env Band-structure settings and physical results.
