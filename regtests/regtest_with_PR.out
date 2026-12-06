@@ -1,0 +1,279 @@
+cpu-bind=MASK - n2cn1045, task  0  0 [4138789]: mask 0x|BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB| set
+*************************** Testing started ****************************
+
+----------------------------- Settings ---------------------------------
+MPI ranks:      2
+OpenMP threads: 2
+GPU devices:    0
+Workers:        32
+Timeout [s]:    1800
+Work base dir:  /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07
+MPI exec:       mpiexec --bind-to none -n {N}
+Smoke test:     False
+Valgrind:       False
+Keepalive:      False
+Flag slow:      False
+Debug:          False
+Binary dir:     /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/runtime_s5
+CP2K data dir:  /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/tree/source/data
+VERSION:        psmp
+Flags:          omp,libint,fftw3,libxc,libxc_gpu,parallel,scalapack,spglib,openblas,libwignernj
+------------------------------------------------------------------------
+Copying test files ... done
+Skipping QMMM/QS/regtest-mpi because its requirements are not satisfied.
+Skipping QS/regtest-libgint because its requirements are not satisfied.
+Skipping MIMIC/regtest-qmmm because its requirements are not satisfied.
+Skipping TMC/regtest_ana_on_the_fly because its requirements are not satisfied.
+Skipping QS/regtest-cusolver because its requirements are not satisfied.
+Skipping QS/regtest-dlaf because its requirements are not satisfied.
+Skipping QS/regtest-dlaf-2 because its requirements are not satisfied.
+Skipping QS/regtest-openpmd because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-cuda because its requirements are not satisfied.
+Skipping QS/regtest-pexsi because its requirements are not satisfied.
+Skipping Fist/regtest-deepmd because its requirements are not satisfied.
+Skipping Fist/regtest-quip because its requirements are not satisfied.
+Skipping QS/regtest-skala-cuda because its requirements are not satisfied.
+Skipping QS/regtest-ec because its requirements are not satisfied.
+Skipping QS/regtest-gpw-1 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m1 because its requirements are not satisfied.
+Skipping SIRIUS/regtest-1 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m4 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m3 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m2 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-1 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-gth because its requirements are not satisfied.
+Skipping QS/regtest-gapw because its requirements are not satisfied.
+Skipping QS/regtest-libxc because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-base because its requirements are not satisfied.
+Skipping QS/regtest-gw-kpoints because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1-grad because its requirements are not satisfied.
+Skipping QS/regtest-mp2-grad-1 because its requirements are not satisfied.
+Skipping QS/regtest-dft-vdw-corr-4 because its requirements are not satisfied.
+Skipping QS/regtest-dft-d4-auto-ref because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-coords because its requirements are not satisfied.
+Skipping QS/regtest-as-fci because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-cdft because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-mol because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-ecp because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1-periodic because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3bj-s-ref because its requirements are not satisfied.
+Skipping DFTB/regtest-scc-1-4 because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3-lib-ref because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-mech because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-5 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-3 because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3bj-lib-ref because its requirements are not satisfied.
+Skipping xTB/regtest-3-spglib because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-2 because its requirements are not satisfied.
+Skipping QS/regtest-smeagol-2 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1 because its requirements are not satisfied.
+Skipping QS/regtest-elpa because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3-s-ref because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gradients because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-ae-kp because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-api because its requirements are not satisfied.
+Skipping QS/regtest-rpa-sigma because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-ipea1 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-4 because its requirements are not satisfied.
+Skipping QS/regtest-elpa-qr because its requirements are not satisfied.
+Skipping QS/regtest-gapw-lsroks-skala because its requirements are not satisfied.
+Skipping LIBTEST/libvori because its requirements are not satisfied.
+Skipping LIBTEST/libbqb because its requirements are not satisfied.
+Skipping QS/regtest-pao-5 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-d because its requirements are not satisfied.
+Skipping QS/regtest-trexio because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-gth because its requirements are not satisfied.
+Skipping xTB/regtest-stda because its requirements are not satisfied.
+Skipping QS/regtest-as-qcschema because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-api-debug because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gpw-nlcc because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-ecp because its requirements are not satisfied.
+Skipping Fist/regtest-ace because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-skala because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-base because its requirements are not satisfied.
+Skipping Fist/regtest-nequip because its requirements are not satisfied.
+Skipping QS/regtest-gapw-lsroks-gauxc-pbe because its requirements are not satisfied.
+Skipping QS/regtest-rtbse-gxac because its requirements are not satisfied.
+Skipping Fist/regtest-allegro because its requirements are not satisfied.
+Skipping QS/regtest-trexio-2 because its requirements are not satisfied.
+Skipping Fist/regtest-mace because its requirements are not satisfied.
+Skipping QS/regtest-elpa-2 because its requirements are not satisfied.
+Skipping QS/regtest-eht-guess because its requirements are not satisfied.
+Skipping QMMM/xTB/regtest-tblite because its requirements are not satisfied.
+Skipping Fist/regtest-plumed2 because its requirements are not satisfied.
+Skipping 449 test directories because of --restrictdir.
+Launched 4 test directories and 32 worker...
+
+>>> /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-rpa-realspace-kp
+    01_RIRS_RPA_PBE_periodic_H2.inp:E_RIRS_RPA_EXX                                       -0.8356602277           OK (   4.12 sec)
+    01_RIRS_RPA_PBE_periodic_H2.inp:E_RIRS_RPA_correlation                               -0.0472953577           OK
+    01_RIRS_RPA_PBE_periodic_H2.inp:M011                                                 -0.9403467701           OK
+    02_RIRS_RPA_PBE_periodic_H2_odd_k.inp:E_RIRS_RPA_EXX                                 -0.8346887896           OK (   3.64 sec)
+    02_RIRS_RPA_PBE_periodic_H2_odd_k.inp:E_RIRS_RPA_correlation                         -0.0471488379           OK
+    02_RIRS_RPA_PBE_periodic_H2_odd_k.inp:M011                                           -0.9392313825           OK
+    03_RIRS_RPA_PBE_periodic_H2_all_electron.inp:E_RIRS_RPA_EXX                          -0.6503690208           OK (   3.70 sec)
+    03_RIRS_RPA_PBE_periodic_H2_all_electron.inp:E_RIRS_RPA_correlation                  -0.0661220195           OK
+    04_RIRS_RPA_PBE_He_AUTO_RI_multiplet.inp:E_RIRS_RPA_EXX                              -0.9266802343           OK (   2.36 sec)
+    04_RIRS_RPA_PBE_He_AUTO_RI_multiplet.inp:E_RIRS_RPA_correlation                      -0.0373400711           OK
+<<< /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-rpa-realspace-kp (1 of 4) done in 13.82 sec
+>>> /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-gw-realspace-kp
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_RIRS_HOMO                                                 -4.18           OK (   6.49 sec)
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_RIRS_LUMO                                                18.632           OK
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_G0W0_indirect_gap                                        22.812           OK
+    09_RIRS_G0W0_PBE_periodic_H2.inp:E_G0W0_direct_gap                                          22.904           OK
+    10_RIRS_G0W0_PBE_periodic_AUTO_RI_H2.inp:Auto_RI_Size                                           10           OK (   6.05 sec)
+    10_RIRS_G0W0_PBE_periodic_AUTO_RI_H2.inp:E_G0W0_indirect_gap                                 22.74           OK
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_RIRS_HOMO                                         -10.225           OK (   5.65 sec)
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_RIRS_LUMO                                          24.108           OK
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_G0W0_indirect_gap                                  34.333           OK
+    11_RIRS_G0W0_PBE_periodic_H2_odd_k.inp:E_G0W0_direct_gap                                    34.333           OK
+    12_RIRS_G0W0_PBE_2D_AUTO_RI_H2_odd_k.inp:Auto_RI_Size                                            2           OK (   3.86 sec)
+    12_RIRS_G0W0_PBE_2D_AUTO_RI_H2_odd_k.inp:E_G0W0_indirect_gap                                23.241           OK
+    12_RIRS_G0W0_PBE_2D_AUTO_RI_H2_odd_k.inp:E_G0W0_direct_gap                                  24.794           OK
+    13_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GAPW.inp:Auto_RI_Size                                             2           OK (   3.56 sec)
+    13_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GAPW.inp:E_G0W0_indirect_gap                                 23.094           OK
+    13_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GAPW.inp:E_G0W0_direct_gap                                   24.008           OK
+    14_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GPW.inp:Auto_RI_Size                                              2           OK (   3.85 sec)
+    14_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GPW.inp:E_G0W0_indirect_gap                                  23.102           OK
+    14_RIRS_G0W0_PBE_2D_AUTO_RI_H2_GPW.inp:E_G0W0_direct_gap                                    24.016           OK
+    16_RIRS_G0W0_PBE0_ADMM_periodic_H2.inp:E_RIRS_HOMO                                         -10.335           OK (  10.32 sec)
+    16_RIRS_G0W0_PBE0_ADMM_periodic_H2.inp:E_G0W0_indirect_gap                                  34.346           OK
+    17_RIRS_G0W0_PBE_periodic_H2_all_electron.inp:E_RIRS_HOMO                                  -15.379           OK (   3.66 sec)
+    17_RIRS_G0W0_PBE_periodic_H2_all_electron.inp:E_G0W0_indirect_gap                           19.997           OK
+<<< /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-gw-realspace-kp (2 of 4) done in 43.44 sec
+>>> /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-gw-realspace
+    01_RIRS_G0W0_PBE_H2O.inp:RIRS_Grid                                                             608           OK (   4.44 sec)
+    01_RIRS_G0W0_PBE_H2O.inp:E_molecule_G0W0_HOMO                                               -6.139           OK
+    01_RIRS_G0W0_PBE_H2O.inp:E_molecule_G0W0_LUMO                                               17.286           OK
+    01_RIRS_G0W0_PBE_H2O.inp:E_molecule_G0W0_gap                                                23.425           OK
+    02_RIRS_G0W0_PBE0_H2O.inp                                                                   23.901           OK (   5.20 sec)
+    03_RIRS_G0W0_PBE0_O2.inp:RIRS_Grid                                                             672           OK (   5.60 sec)
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_HOMO                                               -6.674           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_LUMO                                               10.703           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_gap                                                17.377           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_alpha_gap                                          28.605           OK
+    03_RIRS_G0W0_PBE0_O2.inp:E_molecule_G0W0_beta_gap                                           21.627           OK
+    04_RIRS_G0W0_GPW_PBE_H2O.inp:E_molecule_G0W0_HOMO                                           -6.368           OK (   3.95 sec)
+    04_RIRS_G0W0_GPW_PBE_H2O.inp:E_molecule_G0W0_LUMO                                           16.503           OK
+    04_RIRS_G0W0_GPW_PBE_H2O.inp:E_molecule_G0W0_gap                                            22.871           OK
+    05_RIRS_RESTART_G0W0_PBE_H2O.inp:E_molecule_G0W0_HOMO                                       -6.078           OK (   3.70 sec)
+    05_RIRS_RESTART_G0W0_PBE_H2O.inp:E_molecule_G0W0_LUMO                                        17.01           OK
+    05_RIRS_RESTART_G0W0_PBE_H2O.inp:E_molecule_G0W0_gap                                        23.089           OK
+    06_RIRS_G0W0_PBE_H2O_CUTOFFS.inp:E_molecule_G0W0_HOMO                                       -5.889           OK (   4.22 sec)
+    06_RIRS_G0W0_PBE_H2O_CUTOFFS.inp:E_molecule_G0W0_LUMO                                       17.335           OK
+    06_RIRS_G0W0_PBE_H2O_CUTOFFS.inp:E_molecule_G0W0_gap                                        23.223           OK
+    07_RIRS_EVGW0_GPW_PBE_H2O.inp:E_molecule_evGW0_HOMO                                         -6.781           OK (   4.58 sec)
+    07_RIRS_EVGW0_GPW_PBE_H2O.inp:E_molecule_evGW0_LUMO                                         16.706           OK
+    07_RIRS_EVGW0_GPW_PBE_H2O.inp:E_molecule_evGW0_gap                                          23.487           OK
+    08_RIRS_EVGW0_PBE0_O2.inp:E_molecule_evGW0_HOMO                                             -6.716           OK (   6.15 sec)
+    08_RIRS_EVGW0_PBE0_O2.inp:E_molecule_evGW0_LUMO                                             10.704           OK
+    08_RIRS_EVGW0_PBE0_O2.inp:E_molecule_evGW0_gap                                              17.419           OK
+    09_RIRS_G0W0_PBE_Gamma_H2O.inp                                                              22.529           OK (   5.58 sec)
+    10_RIRS_G0W0_PBE_2D_Gamma_H2_GPW.inp                                                        19.046           OK (   8.02 sec)
+    11_RIRS_EVGW0_PBE_Gamma_H2O.inp                                                              22.92           OK (   5.09 sec)
+    12_RIRS_G0W0_PBE_Gamma_CH4.inp                                                              34.049           OK (   3.43 sec)
+    auto-ri-size-H2O.inp:Auto_RI_Size                                                               14           OK (   3.83 sec)
+    auto-ri-size-H2O.inp:RIRS_Grid                                                                  42           OK
+    auto-ri-size-H2O.inp:E_molecule_G0W0_gap                                                    24.111           OK
+    rirs-grid-cholesky-H2O.inp:RIRS_Grid                                                            14           OK (   3.81 sec)
+    rirs-grid-cholesky-H2O.inp:RIRS_Grid_Optimization_Error                                     0.0049           OK
+    rirs-grid-optimization-ratio-H2O.inp:RIRS_Grid                                                  24           OK (   3.83 sec)
+    rirs-grid-optimization-ratio-H2O.inp:RIRS_Grid_Optimization_Error                          0.00083           OK
+    rirs-grid-rank-saturation-maximin-H2O.inp                                                      280           OK (   3.90 sec)
+    15_RIRS_G0W0_PBE0_ADMM_H2O.inp:E_molecule_G0W0_HOMO                                         -6.796           OK (   5.88 sec)
+    15_RIRS_G0W0_PBE0_ADMM_H2O.inp:E_molecule_G0W0_gap                                          23.423           OK
+    16_RIRS_G0W0_PBE0_O2_SMEAR.inp:E_molecule_G0W0_gap                                          17.376           OK (   4.88 sec)
+    16_RIRS_G0W0_PBE0_O2_SMEAR.inp:E_molecule_G0W0_beta_gap                                     21.627           OK
+    17_RIRS_G0W0_PBE_H2O_RI_PSEUDO_INVERSE.inp:E_molecule_G0W0_HOMO                             -6.139           OK (   3.99 sec)
+    17_RIRS_G0W0_PBE_H2O_RI_PSEUDO_INVERSE.inp:E_molecule_G0W0_gap                              23.425           OK
+<<< /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-gw-realspace (3 of 4) done in 90.06 sec
+>>> /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-rtbse-linearized-rirs
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_1st_excit_ener                                          16.8331           OK (   8.00 sec)
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_2nd_excit_ener                                           28.993           OK
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_3rd_excit_ener                                          38.5494           OK
+    h2_linrtbse_abba_rirs.inp:LinRTBSE_static_pol_xx                                      0.6287190168           OK
+    h2_linrtbse_abba_rirs_nodiag.inp                                                      0.6287190395           OK (   7.61 sec)
+    h2_linrtbse_tda_full_rirs.inp:LinRTBSE_1st_excit_ener                                      17.4333           OK (   6.49 sec)
+    h2_linrtbse_tda_full_rirs.inp:LinRTBSE_2nd_excit_ener                                      29.2197           OK
+    h2_linrtbse_tda_full_rirs.inp:LinRTBSE_3rd_excit_ener                                       38.974           OK
+    h2_linrtbse_tda_full_rirs.inp:LinRTBSE_static_pol_xx                                  0.8478930903           OK
+    h2_linrtbse_tda_full_rirs_gridsel3.inp:RIRS_Grid                                               272           OK (   8.16 sec)
+    h2_linrtbse_tda_full_rirs_gridsel3.inp:LinRTBSE_1st_excit_ener                             17.4333           OK
+    h2_linrtbse_tda_full_rirs_gridsel3.inp:LinRTBSE_2nd_excit_ener                             29.2197           OK
+    h2_linrtbse_tda_full_rirs_gridsel3.inp:LinRTBSE_3rd_excit_ener                             38.9739           OK
+    h2_linrtbse_tda_full_rirs_gridsel3.inp:LinRTBSE_static_pol_xx                         0.8478930907           OK
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_1st_excit_ener                                     16.8324           OK (   8.01 sec)
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_2nd_excit_ener                                     29.0028           OK
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_3rd_excit_ener                                      38.618           OK
+    h2_linrtbse_abba_full_rirs.inp:LinRTBSE_static_pol_xx                                 0.6287283261           OK
+    h2_linrtbse_tda_full_rirs_w0cut_wide.inp:LinRTBSE_1st_excit_ener                           17.4333           OK (   7.85 sec)
+    h2_linrtbse_tda_full_rirs_w0cut_wide.inp:LinRTBSE_2nd_excit_ener                           29.2197           OK
+    h2_linrtbse_tda_full_rirs_w0cut_wide.inp:LinRTBSE_3rd_excit_ener                            38.974           OK
+    h2_linrtbse_tda_full_rirs_w0cut_wide.inp:LinRTBSE_static_pol_xx                       0.8478930907           OK
+    h2_linrtbse_tda_full_rirs_w0cut.inp:LinRTBSE_1st_excit_ener                                22.8397           OK (   6.45 sec)
+    h2_linrtbse_tda_full_rirs_w0cut.inp:LinRTBSE_2nd_excit_ener                                 34.809           OK
+    h2_linrtbse_tda_full_rirs_w0cut.inp:LinRTBSE_3rd_excit_ener                                44.7573           OK
+    h2_linrtbse_tda_full_rirs_w0cut.inp:LinRTBSE_static_pol_xx                             1.105095132           OK
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_1st_excit_ener                               22.6814           OK (   6.27 sec)
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_2nd_excit_ener                               34.5768           OK
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_3rd_excit_ener                               44.6173           OK
+    h2_linrtbse_abba_full_rirs_w0cut.inp:LinRTBSE_static_pol_xx                           0.9685033914           OK
+    h2_linrtbse_tda_full_rirs_auto_ri.inp:Auto_RI_Size                                              36           OK (   6.98 sec)
+    h2_linrtbse_tda_full_rirs_auto_ri.inp:RIRS_Grid                                                 96           OK
+    h2_linrtbse_tda_full_rirs_auto_ri.inp:LinRTBSE_1st_excit_ener                              17.4182           OK
+    h2_linrtbse_tda_full_rirs_auto_ri.inp:LinRTBSE_2nd_excit_ener                              29.2182           OK
+    h2_linrtbse_tda_full_rirs_auto_ri.inp:LinRTBSE_3rd_excit_ener                              38.9062           OK
+    h2_linrtbse_tda_full_rirs_auto_ri.inp:LinRTBSE_static_pol_xx                          0.8475068924           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_1st_excit_ener                                         9.2925           OK (   8.24 sec)
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_2nd_excit_ener                                        20.9771           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_3rd_excit_ener                                        31.2973           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_static_pol_xx                                     15.86734879           OK
+    h2_linrtbse_tda_rirs_ks.inp:LinRTBSE_dipole_response_x                               3.1349117e-05           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_1st_excit_ener                                        8.2019           OK (   4.98 sec)
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_2nd_excit_ener                                       20.6813           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_3rd_excit_ener                                       30.8335           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_static_pol_xx                                    9.657887428           OK
+    h2_linrtbse_abba_rirs_ks.inp:LinRTBSE_dipole_response_x                               2.172365e-05           OK
+    h2_linrtbse_tda_full_rirs_nodiag.inp                                                  0.8478930906           OK (   6.09 sec)
+    h2_linrtbse_tda_full_rirs_kernel_ri_default.inp:LinRTBSE_1st_excit_ener                    17.4333           OK (   7.17 sec)
+    h2_linrtbse_tda_full_rirs_kernel_ri_default.inp:LinRTBSE_2nd_excit_ener                    29.2197           OK
+    h2_linrtbse_tda_full_rirs_kernel_ri_default.inp:LinRTBSE_3rd_excit_ener                     38.974           OK
+    h2_linrtbse_tda_full_rirs_kernel_ri_default.inp:LinRTBSE_static_pol_xx                0.8478930907           OK
+    h2_linrtbse_tda_full_rirs_kernel_ri_default.inp:TextAbsent                                       -           OK
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_1st_excit_ener                                  21.5096           OK (   3.36 sec)
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_2nd_excit_ener                                  33.8565           OK
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_3rd_excit_ener                                  45.7601           OK
+    h2_linrtbse_tda_full_rirs_rpa.inp:LinRTBSE_static_pol_xx                               1.077602692           OK
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_1st_excit_ener                                       8.6363           OK (   3.71 sec)
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_2nd_excit_ener                                       19.955           OK
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_3rd_excit_ener                                      29.9833           OK
+    h2_linrtbse_tda_rirs_tdhf.inp:LinRTBSE_static_pol_xx                                  0.4317375122           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_1st_excit_ener                                   20.8453           OK (   4.81 sec)
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_2nd_excit_ener                                   33.4423           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_3rd_excit_ener                                   45.0843           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_static_pol_xx                                 3.43189593           OK
+    h2_linrtbse_abba_rirs_alpha0.inp:LinRTBSE_dipole_response_x                         -2.8177919e-05           OK
+<<< /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0000_build_s5/regtest_s5/TEST-2026-12-06_06-24-07/QS/regtest-rtbse-linearized-rirs (4 of 4) done in 104.19 sec
+------------------------------- Errors ---------------------------------
+
+
+------------------------------- Timings --------------------------------
+Plot: name="timings", title="Timing Distribution", ylabel="time [s]"
+PlotPoint: name="100th_percentile", plot="timings", label="100th %ile", y=10.32, yerr=0.0
+PlotPoint: name="99th_percentile", plot="timings", label="99th %ile", y=9.36, yerr=0.0
+PlotPoint: name="98th_percentile", plot="timings", label="98th %ile", y=8.40, yerr=0.0
+PlotPoint: name="95th_percentile", plot="timings", label="95th %ile", y=8.12, yerr=0.0
+PlotPoint: name="90th_percentile", plot="timings", label="90th %ile", y=8.00, yerr=0.0
+PlotPoint: name="80th_percentile", plot="timings", label="80th %ile", y=6.88, yerr=0.0
+
+------------------------------- Summary --------------------------------
+Number of FAILED  tests 0
+Number of WRONG   tests 0
+Number of CORRECT tests 142
+Total number of   tests 142
+
+Summary: correct: 142 / 142; 2min
+Status: OK
+
+*************************** Testing ended ******************************

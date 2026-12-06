@@ -1,0 +1,7 @@
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4710             1.4710          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3040             3.3040          0.0  eV/meV          8.6      9.0     0.0/0.0    
+rpa_Si_o5                    E^EXX           -2.1289670060      -2.1289670060       0.0000  Ha/meV
+rpa_Si_o5                    E_c             -0.3894858860      -0.3894858860       0.0000  Ha/meV
+rpa_Si_o5                    E_total         -7.9751321072      -7.9751321072       0.0000  Ha/meV         35.0     34.2     0.0/0.0    

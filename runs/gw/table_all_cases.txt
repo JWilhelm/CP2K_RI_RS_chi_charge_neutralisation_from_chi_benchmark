@@ -1,0 +1,19 @@
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_LiF_o5                    HF gap                22.4130            22.4090         -4.0  eV/meV
+gw_LiF_o5                    gap ind.              14.2890            14.2760        -13.0  eV/meV
+gw_LiF_o5                    gap dir.              14.2890            14.2760        -13.0  eV/meV        231.7    231.9     0.0/0.0    
+gw_MgO_o5                    HF gap                15.5260            15.5220         -4.0  eV/meV
+gw_MgO_o5                    gap ind.               8.1180             8.1150         -3.0  eV/meV
+gw_MgO_o5                    gap dir.               8.1180             8.1150         -3.0  eV/meV         13.2     12.9     0.0/0.0    
+gw_MoS2_mono_o5_5_1          HF gap                 7.6240             7.6240          0.0  eV/meV
+gw_MoS2_mono_o5_5_1          gap ind.               2.9870             2.9870          0.0  eV/meV
+gw_MoS2_mono_o5_5_1          gap dir.               3.1840             3.1840          0.0  eV/meV         13.0     12.9     0.0/0.0    
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4710             1.4710          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3040             3.3040          0.0  eV/meV          8.5      8.5     0.0/0.0    
+gw_Si_s4                     HF gap                 6.3920             6.3920          0.0  eV/meV
+gw_Si_s4                     gap ind.               1.9290             1.9290          0.0  eV/meV
+gw_Si_s4                     gap dir.               3.3990             3.3990          0.0  eV/meV          8.1      8.0     0.0/0.0    
+gw_anatase_o3_3_1            HF gap                13.1630            13.1640          1.0  eV/meV
+gw_anatase_o3_3_1            gap ind.               3.2650             3.2660          1.0  eV/meV
+gw_anatase_o3_3_1            gap dir.               3.2650             3.2660          1.0  eV/meV         75.7     75.8     0.3/0.0    

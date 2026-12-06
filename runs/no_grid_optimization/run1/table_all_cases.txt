@@ -1,0 +1,25 @@
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_LiF_o5                    HF gap                22.4290            22.4290          0.0  eV/meV
+gw_LiF_o5                    gap ind.              14.3030            14.3020         -1.0  eV/meV
+gw_LiF_o5                    gap dir.              14.3030            14.3020         -1.0  eV/meV        545.1    579.1     0.0/0.0    
+gw_MgO_o5                    HF gap                15.5150            15.5150          0.0  eV/meV
+gw_MgO_o5                    gap ind.               8.1090             8.1090          0.0  eV/meV
+gw_MgO_o5                    gap dir.               8.1090             8.1090          0.0  eV/meV         25.4     27.1     0.0/0.0    
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4700             1.4700          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3020             3.3020          0.0  eV/meV         25.6     26.2     0.0/0.0    
+gw_anatase_o3_3_1            HF gap                13.1640            13.1640          0.0  eV/meV
+gw_anatase_o3_3_1            gap ind.               3.2660             3.2660          0.0  eV/meV
+gw_anatase_o3_3_1            gap dir.               3.2660             3.2660          0.0  eV/meV        334.5    329.3     2.0/0.0    
+rpa_LiF_o5                   E^EXX           -6.2518355014      -6.2518354971       0.0001  Ha/meV
+rpa_LiF_o5                   E_c             -0.4510372252      -0.4510372254      -0.0000  Ha/meV
+rpa_LiF_o5                   E_total        -31.9408525133     -31.9408525092       0.0001  Ha/meV       2045.1   1960.6     0.1/0.0    
+rpa_MgO_o5                   E^EXX          -11.6090960038     -11.6090959982       0.0002  Ha/meV
+rpa_MgO_o5                   E_c             -0.5419868222      -0.5419868219       0.0000  Ha/meV
+rpa_MgO_o5                   E_total        -79.3230323063     -79.3230323005       0.0002  Ha/meV        166.9    152.8     0.4/0.0    
+rpa_SiC_o5                   E^EXX           -2.7388163221      -2.7388163226      -0.0000  Ha/meV
+rpa_SiC_o5                   E_c             -0.4203190134      -0.4203190141      -0.0000  Ha/meV
+rpa_SiC_o5                   E_total         -9.7539436563      -9.7539436576      -0.0000  Ha/meV        100.2    100.1     0.1/0.0    
+rpa_Si_o5                    E^EXX           -2.1292568073      -2.1292568073       0.0000  Ha/meV
+rpa_Si_o5                    E_c             -0.3897746092      -0.3897746092       0.0000  Ha/meV
+rpa_Si_o5                    E_total         -7.9757106318      -7.9757106318       0.0000  Ha/meV         61.7     61.8     0.1/0.0    

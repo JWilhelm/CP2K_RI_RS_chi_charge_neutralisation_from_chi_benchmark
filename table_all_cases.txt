@@ -1,0 +1,179 @@
+Table of all test cases: current CP2K master ac741e6bd2 vs the PR (both built from the same tree on Noctua 2).
+RPA quantities in Ha, PR - master in meV; G0W0 and HF gaps in eV (printed by CP2K with 3 decimals), PR - master in meV.
+t_leak: time of the q = 0 charge neutralisation step (master: orbital sums, PR: from chi(q=0)); on shifted even meshes (s4, s6) both use the orbital sums.
+
+== runs/rpa
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+rpa_CaO_o5                   E^EXX           -8.1427020127      -8.1427020128      -0.0000  Ha/meV
+rpa_CaO_o5                   E_c             -0.5681596554      -0.5681596570      -0.0000  Ha/meV
+rpa_CaO_o5                   E_total        -52.8032912100     -52.8032912118      -0.0000  Ha/meV        239.1    239.3     0.1/0.0    
+rpa_LiF_o5                   E^EXX           -6.2512846005      -6.2512846049      -0.0001  Ha/meV
+rpa_LiF_o5                   E_c             -0.4513375415      -0.4513375383       0.0001  Ha/meV
+rpa_LiF_o5                   E_total        -31.9406019286     -31.9406019299      -0.0000  Ha/meV       1161.2   1159.4     0.0/0.0    
+rpa_LiF_o7                   E^EXX           -5.7930528182      -5.7930528143       0.0001  Ha/meV
+rpa_LiF_o7                   E_c             -0.4350949587      -0.4350949595      -0.0000  Ha/meV
+rpa_LiF_o7                   E_total        -31.4661609944     -31.4661609913       0.0001  Ha/meV       1276.3   1277.5     0.1/0.0    
+rpa_MgO_o5                   E^EXX          -11.6080974959     -11.6080974958       0.0000  Ha/meV
+rpa_MgO_o5                   E_c             -0.5421646614      -0.5421646610       0.0000  Ha/meV
+rpa_MgO_o5                   E_total        -79.3222116376     -79.3222116372       0.0000  Ha/meV         80.8     80.8     0.1/0.0    
+rpa_MgO_o7                   E^EXX          -11.6062900560     -11.6062900559       0.0000  Ha/meV
+rpa_MgO_o7                   E_c             -0.5427775264      -0.5427775260       0.0000  Ha/meV
+rpa_MgO_o7                   E_total        -79.3212718585     -79.3212718580       0.0000  Ha/meV         88.7     88.5     0.2/0.0    
+rpa_MgO_s6                   E^EXX          -11.6048983028     -11.6048983023       0.0000  Ha/meV
+rpa_MgO_s6                   E_c             -0.5429415263      -0.5429415267      -0.0000  Ha/meV
+rpa_MgO_s6                   E_total        -79.3200566979     -79.3200566978       0.0000  Ha/meV         88.3     88.4     0.1/0.1    
+rpa_MoS2_bulk_o5_5_1         E^EXX          -22.3101254000     -22.3101254000       0.0000  Ha/meV
+rpa_MoS2_bulk_o5_5_1         E_c             -2.8411876108      -2.8411876108       0.0000  Ha/meV
+rpa_MoS2_bulk_o5_5_1         E_total       -177.8010490165    -177.8010490165       0.0000  Ha/meV        255.9    255.6     0.6/0.0    
+rpa_SiC_o5                   E^EXX           -2.7386800693      -2.7386800692       0.0000  Ha/meV
+rpa_SiC_o5                   E_c             -0.4202810452      -0.4202810456      -0.0000  Ha/meV
+rpa_SiC_o5                   E_total         -9.7537694353      -9.7537694355      -0.0000  Ha/meV         65.0     64.3     0.0/0.0    
+rpa_SiC_o7                   E^EXX           -2.7342786325      -2.7342786337      -0.0000  Ha/meV
+rpa_SiC_o7                   E_c             -0.4219673603      -0.4219673587       0.0000  Ha/meV
+rpa_SiC_o7                   E_total         -9.7534977937      -9.7534977933       0.0000  Ha/meV         71.6     71.9     0.1/0.0    
+rpa_Si_g6                    E^EXX           -2.1250345548      -2.1250345548       0.0000  Ha/meV
+rpa_Si_g6                    E_c             -0.3911745819      -0.3911745819       0.0000  Ha/meV
+rpa_Si_g6                    E_total         -7.9756804836      -7.9756804836      -0.0000  Ha/meV         38.0     37.9     0.1/0.0    
+rpa_Si_o5                    E^EXX           -2.1289670060      -2.1289670060       0.0000  Ha/meV
+rpa_Si_o5                    E_c             -0.3894858860      -0.3894858860       0.0000  Ha/meV
+rpa_Si_o5                    E_total         -7.9751321072      -7.9751321072       0.0000  Ha/meV         34.7     34.4     0.0/0.0    
+rpa_Si_o7                    E^EXX           -2.1231018581      -2.1231018581       0.0000  Ha/meV
+rpa_Si_o7                    E_c             -0.3919972631      -0.3919972631       0.0000  Ha/meV
+rpa_Si_o7                    E_total         -7.9756659478      -7.9756659478       0.0000  Ha/meV         41.0     40.9     0.1/0.0    
+rpa_Si_s6                    E^EXX           -2.1204414397      -2.1204414397       0.0000  Ha/meV
+rpa_Si_s6                    E_c             -0.3934136266      -0.3934136266       0.0000  Ha/meV
+rpa_Si_s6                    E_total         -7.9752332251      -7.9752332251       0.0000  Ha/meV         37.9     37.6     0.1/0.1    
+rpa_anatase_o3_3_1           E^EXX          -52.3973492781     -52.3973492785      -0.0000  Ha/meV
+rpa_anatase_o3_3_1           E_c             -5.6344304202      -5.6344304202       0.0000  Ha/meV
+rpa_anatase_o3_3_1           E_total       -361.6221847599    -361.6221847603      -0.0000  Ha/meV       1076.0   1073.6     2.1/0.0    
+rpa_hBN_o5_5_3               E^EXX           -6.7236468017      -6.7236468017       0.0000  Ha/meV
+rpa_hBN_o5_5_3               E_c             -0.8616751750      -0.8616751750       0.0000  Ha/meV
+rpa_hBN_o5_5_3               E_total        -25.9531838378     -25.9531838378       0.0000  Ha/meV         94.2     93.9     0.2/0.0    
+
+== runs/no_grid_optimization/run1
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_LiF_o5                    HF gap                22.4290            22.4290          0.0  eV/meV
+gw_LiF_o5                    gap ind.              14.3030            14.3020         -1.0  eV/meV
+gw_LiF_o5                    gap dir.              14.3030            14.3020         -1.0  eV/meV        545.1    579.1     0.0/0.0    
+gw_MgO_o5                    HF gap                15.5150            15.5150          0.0  eV/meV
+gw_MgO_o5                    gap ind.               8.1090             8.1090          0.0  eV/meV
+gw_MgO_o5                    gap dir.               8.1090             8.1090          0.0  eV/meV         25.4     27.1     0.0/0.0    
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4700             1.4700          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3020             3.3020          0.0  eV/meV         25.6     26.2     0.0/0.0    
+gw_anatase_o3_3_1            HF gap                13.1640            13.1640          0.0  eV/meV
+gw_anatase_o3_3_1            gap ind.               3.2660             3.2660          0.0  eV/meV
+gw_anatase_o3_3_1            gap dir.               3.2660             3.2660          0.0  eV/meV        334.5    329.3     2.0/0.0    
+rpa_LiF_o5                   E^EXX           -6.2518355014      -6.2518354971       0.0001  Ha/meV
+rpa_LiF_o5                   E_c             -0.4510372252      -0.4510372254      -0.0000  Ha/meV
+rpa_LiF_o5                   E_total        -31.9408525133     -31.9408525092       0.0001  Ha/meV       2045.1   1960.6     0.1/0.0    
+rpa_MgO_o5                   E^EXX          -11.6090960038     -11.6090959982       0.0002  Ha/meV
+rpa_MgO_o5                   E_c             -0.5419868222      -0.5419868219       0.0000  Ha/meV
+rpa_MgO_o5                   E_total        -79.3230323063     -79.3230323005       0.0002  Ha/meV        166.9    152.8     0.4/0.0    
+rpa_SiC_o5                   E^EXX           -2.7388163221      -2.7388163226      -0.0000  Ha/meV
+rpa_SiC_o5                   E_c             -0.4203190134      -0.4203190141      -0.0000  Ha/meV
+rpa_SiC_o5                   E_total         -9.7539436563      -9.7539436576      -0.0000  Ha/meV        100.2    100.1     0.1/0.0    
+rpa_Si_o5                    E^EXX           -2.1292568073      -2.1292568073       0.0000  Ha/meV
+rpa_Si_o5                    E_c             -0.3897746092      -0.3897746092       0.0000  Ha/meV
+rpa_Si_o5                    E_total         -7.9757106318      -7.9757106318       0.0000  Ha/meV         61.7     61.8     0.1/0.0    
+
+== runs/no_grid_optimization/run2
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_LiF_o5                    HF gap                22.4290            22.4290          0.0  eV/meV
+gw_LiF_o5                    gap ind.              14.3020            14.3020          0.0  eV/meV
+gw_LiF_o5                    gap dir.              14.3020            14.3020          0.0  eV/meV        541.5    573.9     0.0/0.0    
+gw_MgO_o5                    HF gap                15.5160            15.5150         -1.0  eV/meV
+gw_MgO_o5                    gap ind.               8.1100             8.1090         -1.0  eV/meV
+gw_MgO_o5                    gap dir.               8.1100             8.1090         -1.0  eV/meV         26.7     32.0     0.0/0.0    
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4700             1.4700          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3020             3.3020          0.0  eV/meV         25.1     25.1     0.0/0.0    
+gw_anatase_o3_3_1            HF gap                13.1640            13.1640          0.0  eV/meV
+gw_anatase_o3_3_1            gap ind.               3.2660             3.2660          0.0  eV/meV
+gw_anatase_o3_3_1            gap dir.               3.2660             3.2660          0.0  eV/meV        324.6    319.9     2.7/0.0    
+rpa_LiF_o5                   E^EXX           -6.2518354997      -6.2518354995       0.0000  Ha/meV
+rpa_LiF_o5                   E_c             -0.4510372253      -0.4510372275      -0.0001  Ha/meV
+rpa_LiF_o5                   E_total        -31.9408525117     -31.9408525137      -0.0001  Ha/meV       2045.3   1930.0     0.1/0.0    
+rpa_MgO_o5                   E^EXX          -11.6090960090     -11.6090960110      -0.0001  Ha/meV
+rpa_MgO_o5                   E_c             -0.5419868229      -0.5419868227       0.0000  Ha/meV
+rpa_MgO_o5                   E_total        -79.3230323122     -79.3230323140      -0.0000  Ha/meV        141.7    158.9     0.4/0.0    
+rpa_SiC_o5                   E^EXX           -2.7388163232      -2.7388163242      -0.0000  Ha/meV
+rpa_SiC_o5                   E_c             -0.4203190134      -0.4203190140      -0.0000  Ha/meV
+rpa_SiC_o5                   E_total         -9.7539436574      -9.7539436590      -0.0000  Ha/meV        100.2     99.7     0.1/0.0    
+rpa_Si_o5                    E^EXX           -2.1292568073      -2.1292568073       0.0000  Ha/meV
+rpa_Si_o5                    E_c             -0.3897746092      -0.3897746092       0.0000  Ha/meV
+rpa_Si_o5                    E_total         -7.9757106318      -7.9757106318      -0.0000  Ha/meV         63.3     61.4     0.1/0.0    
+
+== runs/gw
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_LiF_o5                    HF gap                22.4130            22.4090         -4.0  eV/meV
+gw_LiF_o5                    gap ind.              14.2890            14.2760        -13.0  eV/meV
+gw_LiF_o5                    gap dir.              14.2890            14.2760        -13.0  eV/meV        231.7    231.9     0.0/0.0    
+gw_MgO_o5                    HF gap                15.5260            15.5220         -4.0  eV/meV
+gw_MgO_o5                    gap ind.               8.1180             8.1150         -3.0  eV/meV
+gw_MgO_o5                    gap dir.               8.1180             8.1150         -3.0  eV/meV         13.2     12.9     0.0/0.0    
+gw_MoS2_mono_o5_5_1          HF gap                 7.6240             7.6240          0.0  eV/meV
+gw_MoS2_mono_o5_5_1          gap ind.               2.9870             2.9870          0.0  eV/meV
+gw_MoS2_mono_o5_5_1          gap dir.               3.1840             3.1840          0.0  eV/meV         13.0     12.9     0.0/0.0    
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4710             1.4710          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3040             3.3040          0.0  eV/meV          8.5      8.5     0.0/0.0    
+gw_Si_s4                     HF gap                 6.3920             6.3920          0.0  eV/meV
+gw_Si_s4                     gap ind.               1.9290             1.9290          0.0  eV/meV
+gw_Si_s4                     gap dir.               3.3990             3.3990          0.0  eV/meV          8.1      8.0     0.0/0.0    
+gw_anatase_o3_3_1            HF gap                13.1630            13.1640          1.0  eV/meV
+gw_anatase_o3_3_1            gap ind.               3.2650             3.2660          1.0  eV/meV
+gw_anatase_o3_3_1            gap dir.               3.2650             3.2660          1.0  eV/meV         75.7     75.8     0.3/0.0    
+
+== runs/gw_repeat
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_LiF_o5                    HF gap                22.4120            22.4090         -3.0  eV/meV
+gw_LiF_o5                    gap ind.              14.2740            14.2960         22.0  eV/meV
+gw_LiF_o5                    gap dir.              14.2740            14.2960         22.0  eV/meV        265.8    232.6     0.0/0.0    
+gw_MgO_o5                    HF gap                15.5220            15.5240          2.0  eV/meV
+gw_MgO_o5                    gap ind.               8.1150             8.1170          2.0  eV/meV
+gw_MgO_o5                    gap dir.               8.1150             8.1170          2.0  eV/meV         13.3     12.9     0.0/0.0    
+gw_MoS2_mono_o5_5_1          HF gap                 7.6240             7.6240          0.0  eV/meV
+gw_MoS2_mono_o5_5_1          gap ind.               2.9870             2.9870          0.0  eV/meV
+gw_MoS2_mono_o5_5_1          gap dir.               3.1840             3.1840          0.0  eV/meV         12.4     12.3     0.0/0.0    
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4710             1.4710          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3040             3.3040          0.0  eV/meV         10.6     11.3     0.0/0.0    
+gw_Si_s4                     HF gap                 6.3920             6.3920          0.0  eV/meV
+gw_Si_s4                     gap ind.               1.9290             1.9290          0.0  eV/meV
+gw_Si_s4                     gap dir.               3.3990             3.3990          0.0  eV/meV          9.8      9.9     0.0/0.0    
+gw_anatase_o3_3_1            HF gap                13.1650            13.1640         -1.0  eV/meV
+gw_anatase_o3_3_1            gap ind.               3.2660             3.2650         -1.0  eV/meV
+gw_anatase_o3_3_1            gap dir.               3.2660             3.2650         -1.0  eV/meV         79.1     85.6     0.3/0.0    
+
+== runs/gw_eps_filter
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_MgO_o5_ef10               HF gap                15.5210            15.5210          0.0  eV/meV
+gw_MgO_o5_ef10               gap ind.               8.1150             8.1160          1.0  eV/meV
+gw_MgO_o5_ef10               gap dir.               8.1150             8.1160          1.0  eV/meV         16.2     16.5     0.0/0.0    
+gw_MgO_o5_ef12               HF gap                15.5230            15.5230          0.0  eV/meV
+gw_MgO_o5_ef12               gap ind.               8.1170             8.1170          0.0  eV/meV
+gw_MgO_o5_ef12               gap dir.               8.1170             8.1170          0.0  eV/meV         19.6     19.5     0.0/0.0    
+gw_anatase_o3_3_1_ef10       HF gap                13.1640            13.1630         -1.0  eV/meV
+gw_anatase_o3_3_1_ef10       gap ind.               3.2650             3.2650          0.0  eV/meV
+gw_anatase_o3_3_1_ef10       gap dir.               3.2650             3.2650          0.0  eV/meV        121.5    121.2     0.3/0.0    
+gw_anatase_o3_3_1_ef12       HF gap                13.1640            13.1640          0.0  eV/meV
+gw_anatase_o3_3_1_ef12       gap ind.               3.2660             3.2660          0.0  eV/meV
+gw_anatase_o3_3_1_ef12       gap dir.               3.2660             3.2660          0.0  eV/meV        200.6    200.0     0.3/0.0    
+
+== runs/pilot
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_Si_o5                     HF gap                 6.0120             6.0120          0.0  eV/meV
+gw_Si_o5                     gap ind.               1.4710             1.4710          0.0  eV/meV
+gw_Si_o5                     gap dir.               3.3040             3.3040          0.0  eV/meV          8.6      9.0     0.0/0.0    
+rpa_Si_o5                    E^EXX           -2.1289670060      -2.1289670060       0.0000  Ha/meV
+rpa_Si_o5                    E_c             -0.3894858860      -0.3894858860       0.0000  Ha/meV
+rpa_Si_o5                    E_total         -7.9751321072      -7.9751321072       0.0000  Ha/meV         35.0     34.2     0.0/0.0    
+
+== run-to-run check, same binary twice (current CP2K master): runs/gw vs runs/gw_repeat (current_master), G0W0 indirect gap in eV
+gw_LiF_o5              G0W0   14.289   14.274   HF   22.413   22.412
+gw_MgO_o5              G0W0    8.118    8.115   HF   15.526   15.522
+gw_anatase_o3_3_1      G0W0    3.265    3.266   HF   13.163   13.165
+gw_Si_o5               G0W0    1.471    1.471   HF    6.012    6.012
+gw_Si_s4               G0W0    1.929    1.929   HF    6.392    6.392
+gw_MoS2_mono_o5_5_1    G0W0    2.987    2.987   HF    7.624    7.624

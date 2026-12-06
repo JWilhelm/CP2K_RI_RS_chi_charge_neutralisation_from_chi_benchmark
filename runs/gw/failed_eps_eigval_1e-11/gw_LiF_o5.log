@@ -1,0 +1,5 @@
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-06T06:56:58.413] error: *** STEP 35645469.3 ON n2cn0866 CANCELLED AT 2026-12-06T06:56:58 DUE to SIGNAL Killed ***
+srun: error: n2cn0866: task 0: Exited with exit code 1
+srun: Terminating StepId=35645469.3
+srun: error: n2cn0866: tasks 1-7: Killed

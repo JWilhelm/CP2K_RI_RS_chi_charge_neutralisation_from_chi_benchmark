@@ -1,0 +1,13 @@
+case                         quantity       current master            with PR  PR - master  unit   t_master/s   t_PR/s  t_leak m/PR (s)
+gw_MgO_o5_ef10               HF gap                15.5210            15.5210          0.0  eV/meV
+gw_MgO_o5_ef10               gap ind.               8.1150             8.1160          1.0  eV/meV
+gw_MgO_o5_ef10               gap dir.               8.1150             8.1160          1.0  eV/meV         16.2     16.5     0.0/0.0    
+gw_MgO_o5_ef12               HF gap                15.5230            15.5230          0.0  eV/meV
+gw_MgO_o5_ef12               gap ind.               8.1170             8.1170          0.0  eV/meV
+gw_MgO_o5_ef12               gap dir.               8.1170             8.1170          0.0  eV/meV         19.6     19.5     0.0/0.0    
+gw_anatase_o3_3_1_ef10       HF gap                13.1640            13.1630         -1.0  eV/meV
+gw_anatase_o3_3_1_ef10       gap ind.               3.2650             3.2650          0.0  eV/meV
+gw_anatase_o3_3_1_ef10       gap dir.               3.2650             3.2650          0.0  eV/meV        121.5    121.2     0.3/0.0    
+gw_anatase_o3_3_1_ef12       HF gap                13.1640            13.1640          0.0  eV/meV
+gw_anatase_o3_3_1_ef12       gap ind.               3.2660             3.2660          0.0  eV/meV
+gw_anatase_o3_3_1_ef12       gap dir.               3.2660             3.2660          0.0  eV/meV        200.6    200.0     0.3/0.0    
